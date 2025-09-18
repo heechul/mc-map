@@ -1,0 +1,15 @@
+# Build artifacts
+mc_map_detect
+mc_map_detect.o
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor/OS files
+*.swp
+*.swo
+.DS_Store
+
+# Misc
+*.log
